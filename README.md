@@ -2,7 +2,7 @@
 
 A production board for a screen-printing shop. Jobs move through the stages of a real print run — intake, artwork, proofing, screens, press, finishing — with the details a shop actually tracks: job number, client, quantity, ink notes, due date, who owns it.
 
-**[Live demo](https://flatstock.vercel.app)** · React 19 · TypeScript · Vite
+**[Live demo](https://flatstock-pi.vercel.app)** · React 19 · TypeScript · Vite · deployed on Vercel from `main`
 
 ![The board in light mode](docs/board-light.png)
 
